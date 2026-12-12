@@ -66,11 +66,11 @@ You can support me and [buy me a coffee][8], if you want. 🙏🏻
 ## :zap: Recent Activity
 
 <!--START_SECTION:activity-->
-1. 🗣 Commented on [#32291](https://github.com/raycast/extensions/issues/32291) in [raycast/extensions](https://github.com/raycast/extensions)
-2. 💪 Opened PR [#10](https://github.com/natterstefan/dotswitch/pull/10) in [natterstefan/dotswitch](https://github.com/natterstefan/dotswitch)
-3. ❌ Assigned PR [#10](https://github.com/natterstefan/dotswitch/pull/10) in [natterstefan/dotswitch](https://github.com/natterstefan/dotswitch)
-4. 💪 Opened PR [#8](https://github.com/natterstefan/dotswitch/pull/8) in [natterstefan/dotswitch](https://github.com/natterstefan/dotswitch)
-5. ❌ Merged PR [#7](https://github.com/natterstefan/dotswitch/pull/7) in [natterstefan/dotswitch](https://github.com/natterstefan/dotswitch)
+1. ❌ Assigned PR [#156](https://github.com/natterstefan/eslint-config-ns/pull/156) in [natterstefan/eslint-config-ns](https://github.com/natterstefan/eslint-config-ns)
+2. 💪 Opened PR [#156](https://github.com/natterstefan/eslint-config-ns/pull/156) in [natterstefan/eslint-config-ns](https://github.com/natterstefan/eslint-config-ns)
+3. 🗣 Commented on [#155](https://github.com/natterstefan/eslint-config-ns/issues/155) in [natterstefan/eslint-config-ns](https://github.com/natterstefan/eslint-config-ns)
+4. ❌ Labeled PR [#155](https://github.com/natterstefan/eslint-config-ns/pull/155) in [natterstefan/eslint-config-ns](https://github.com/natterstefan/eslint-config-ns)
+5. 🗣 Commented on [#154](https://github.com/natterstefan/eslint-config-ns/issues/154) in [natterstefan/eslint-config-ns](https://github.com/natterstefan/eslint-config-ns)
 <!--END_SECTION:activity-->
 
 ## &#x1f4c8; My GitHub Stats
