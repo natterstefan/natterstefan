@@ -66,11 +66,11 @@ You can support me and [buy me a coffee][8], if you want. 🙏🏻
 ## :zap: Recent Activity
 
 <!--START_SECTION:activity-->
-1. 💪 Opened PR [#163](https://github.com/natterstefan/eslint-config-ns/pull/163) in [natterstefan/eslint-config-ns](https://github.com/natterstefan/eslint-config-ns)
-2. ❌ Merged PR [#162](https://github.com/natterstefan/eslint-config-ns/pull/162) in [natterstefan/eslint-config-ns](https://github.com/natterstefan/eslint-config-ns)
-3. 🗣 Commented on [#162](https://github.com/natterstefan/eslint-config-ns/issues/162) in [natterstefan/eslint-config-ns](https://github.com/natterstefan/eslint-config-ns)
-4. 💪 Opened PR [#162](https://github.com/natterstefan/eslint-config-ns/pull/162) in [natterstefan/eslint-config-ns](https://github.com/natterstefan/eslint-config-ns)
-5. ❌ Merged PR [#161](https://github.com/natterstefan/eslint-config-ns/pull/161) in [natterstefan/eslint-config-ns](https://github.com/natterstefan/eslint-config-ns)
+1. ❌ Closed PR [#163](https://github.com/natterstefan/eslint-config-ns/pull/163) in [natterstefan/eslint-config-ns](https://github.com/natterstefan/eslint-config-ns)
+2. ❌ Merged PR [#164](https://github.com/natterstefan/eslint-config-ns/pull/164) in [natterstefan/eslint-config-ns](https://github.com/natterstefan/eslint-config-ns)
+3. ❌ Assigned PR [#164](https://github.com/natterstefan/eslint-config-ns/pull/164) in [natterstefan/eslint-config-ns](https://github.com/natterstefan/eslint-config-ns)
+4. 💪 Opened PR [#164](https://github.com/natterstefan/eslint-config-ns/pull/164) in [natterstefan/eslint-config-ns](https://github.com/natterstefan/eslint-config-ns)
+5. 💪 Opened PR [#163](https://github.com/natterstefan/eslint-config-ns/pull/163) in [natterstefan/eslint-config-ns](https://github.com/natterstefan/eslint-config-ns)
 <!--END_SECTION:activity-->
 
 ## &#x1f4c8; My GitHub Stats
